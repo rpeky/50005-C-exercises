@@ -30,7 +30,15 @@ Students are recommended to attempt the exercises in the following order:
     - Pointer iteration
     - Character operations
 
-5. `simplefork`
+5. `atoi`
+    - ASCII character handling
+    - Integer parsing
+    - Optional sign handling
+    - Pointer iteration
+    - Overflow checking
+    - Defensive programming
+
+6. `simplefork`
     - `fork()`
     - Parent vs child processes
     - `SIGCHLD`
@@ -39,15 +47,39 @@ Students are recommended to attempt the exercises in the following order:
 
 ---
 
+# Repository Structure
+
+```text
+exercise/
+    Starter exercise code with TODO sections.
+
+solution/
+    Reference solutions for the exercises.
+```
+
+The `exercise/` directory intentionally omits completed implementations so students can attempt the exercises themselves before referring to the reference solutions.
+
+---
 # Compilation
+
+
+Students are encouraged to compile the exercises manually using `gcc` or `clang` before learning build systems and Makefiles.
 
 It is strongly recommended to compile with strict warning flags:
 
+Example:
+
 ```bash
-gcc -Wall -Wextra -Werror -pedantic
+gcc -Wall -Wextra -Werror -pedantic *.c -o test
 ```
 
-Warnings are often signs of real bugs in C programs and should not be ignored.
+or
+
+```bash
+clang -Wall -Wextra -Werror -pedantic *.c -o test
+```
+
+Adhearing to compiler warnings can prevent most bugs in C programs and should not be ignored.
 
 ---
 
@@ -86,6 +118,10 @@ Some exercises and teaching style in this repository were inspired by material e
 
 ---
 
+Some exercises in this repository were inspired by 42 Piscine materials encountered during 42SG piscine 2023 in SUTD
+
+---
+
 # General Advice
 
 - Read compiler warnings carefully.
@@ -102,6 +138,7 @@ man 2 fork
 man 2 waitpid
 man 3 malloc
 man 3 printf
+man 7 ascii
 ```
 
 --- 
