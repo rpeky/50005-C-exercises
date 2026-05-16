@@ -3,6 +3,20 @@ Practice exercises to familiarise students taking 50005 with the C programming l
 
 ---
 
+# C Language Preparation 
+
+As stated in the 50.005 course site [https://natalieagus.github.io/50005/admin/getting-started] prepare the following:
+
+    - Introduction to C Part 1 [https://docs.google.com/document/d/1hcMLXwKqblB9UtalLnbPjIHmxrdAnZaK7Haadhql9jo/edit?tab=t.0#heading=h.15kck6e8yt1p]
+    - Introduction to C Part 2 [https://docs.google.com/document/d/1KcY8mW6D9XM2l-I73KUXmYdaGgYILoRBdkFPcVJBjpM/edit?tab=t.0#heading=h.15kck6e8yt1p]
+    - Introduction to C Part 3 [https://docs.google.com/document/d/1OfXAu2Zaap_pDR4oLrByyVMv2YyUP0WonJTiVuvWsHs/edit?tab=t.0#heading=h.15kck6e8yt1p]
+
+In addition, take a look at the recommended materials listed below that you may find useful.
+
+I recommend giving K&R a read, I learnt C from scratch from this book.
+
+---
+
 # Recommended Progression Order
 
 Students are recommended to attempt the exercises in the following order:
