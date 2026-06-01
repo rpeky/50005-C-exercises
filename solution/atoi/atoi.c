@@ -37,7 +37,7 @@ int cse_atoi(char *str) {
 
 	// read the ascii table, we can compare the char itself to a decimal
 	// since each character is mapped to a specific decimal value
-	// alternatively (*str < 48 || *str > 39)
+	// alternatively (*str < 48 || *str > 57)
 	if (*str < '0' || *str > '9')
 		return -1;
 
