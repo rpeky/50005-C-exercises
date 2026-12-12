@@ -159,6 +159,15 @@ man 3 printf
 man 7 ascii
 ```
 
+- If unsure on what to search with `man`, try `apropos` with a keyword.
+
+```bash
+apropos memory
+apropos printf
+```
+
+- Pipe outputs with `grep` or use `/` in less/more/manpages to search for keywords
+
 --- 
 
 README was formatted in part using GPT to clean up and format the contents
